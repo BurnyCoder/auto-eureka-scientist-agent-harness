@@ -56,7 +56,21 @@ Check for potential confounders.
 
 Make it reproducible. 
 
-Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible.
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+
+Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible.
+
+Fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+Make sure that the evaluation of the hypotheses is correct.
+
+Double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations.
+
+Make sure everything possible has a source in the web and in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
 
 ## Grounding and technical correctness
 
@@ -135,6 +149,8 @@ Compress the empirical results. Compress the research.
 
 ## Paper
 
+Write the paper a format of a good ML/AI paper posted to arXiv, when it comes to content and formatting, when it comes to semantics and syntax.
+
 Include an abstract, context, motivation, introduction, background, method, results, claims, implications, figures, related work, discussion, limitations, conclusion, appendices, etc. 
 
 State novelty. 
@@ -165,15 +181,29 @@ Visualize architecture. Visualize eval scores. Visualize loss graphs. Visualize 
 
 Don't do graph crimes. 
 
-Make an interactive UI with visualizations to explore the positive or/and negative results. Deploy it to GitHub Pages. 
+Make an interactive, colorful, detailed, explained UI with visualizations and graphs. Deploy it to GitHub Pages. 
+
+Visualize the method. Visualize the positive or/and negative results. 
 
 Add a real-time accuracy metrics dashboard that I can see during training so that I can monitor the training run as well.
 
 ## README.md
 
-At the top, mention a short description of what the project is and how it works, motivation, methodology, methods, highlights of the most significant positive and negative results, novelty, features, technologies, etc. Link to sources for methods and results that already exist in the literature. Explain it in layman's terms and in expert terms.
+At the top, mention a short description of what the project is and how it works, motivation, methodology, methods, highlights of the most significant positive and negative results showing what works and what doesn't, novelty, features, technologies, etc. 
+
+Always link to sources for methods, results, etc. that already exist in the literature, codebases, etc. that this work is this building on top of.
+
+Explain the whole paper in an image diagram for an X/Twitter post.
+
+Add a visual architecture diagram(s) like in AI/ML papers on arxiv. Add more diagrams if it's useful. 
 
 Then add image(s). Add video(s) if possible. Add labeled colorful interactive detailed visualizations of both positive and negative results, and expected ground truth, and so on, at the top of README.md, and in website and paper. 
+
+Show very readable side by side comparisons to see what is better or worse in what metrics compared to what baselines etc.
+
+Show concrete inputs and outputs of the models, compare it with ground truth if it exists, etc.
+
+Explain it in layman's terms and in expert terms.
 
 Then go into more detail.
 
@@ -182,8 +212,6 @@ Describe the methodology (model, data, training, eval, etc.) and how to use the 
 Optimize for human readability and technical precision. 
 
 Add visualizations of output examples for new method(s), baseline(s), control(s) (random controls, etc.), ablation(s).
-
-Add an architecture diagram(s) like in AI/ML papers. Add more diagrams if it's useful. 
 
 Add a table showcasing eval scores for new method(s), baseline(s), control(s) (random controls, etc.), ablation(s). 
 
@@ -213,13 +241,17 @@ Add documentation in the docs folder.
 
 First do a literature review of papers, GitHub repos, HuggingFace, Kaggle, guides, forums, discussions, libraries, docs, etc., to see what similar or the same things already exist with insights, code, math, results, solutions, empirical data, models, theory, etc. and write it into reports/literature-review.md and reports/state-of-the-art-review.md . 
 
-After that double-check, fact check all claims and fix them, make sure there are no factual errors and hallucinations. Make sure everything possible has a citation with a link to the source. 
-
 After that, write down a preregistration in the reports/preregistration.md with hypotheses, primary metric, analysis plan, falsification criteria, etc., and push it to GitHub before any results exist, with a detailed README.md. 
 
 After that, double-check, fact-check all claims and fix them, make sure everything has citation.
 
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings.
+
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
 Write a run matrix of planned training runs, inference runs, evaluations, etc., and how they exactly differ in reports/planned-runs.md and README.md. With details such as model, architecture, training setup, data, evaluation, etc. 
 
@@ -227,9 +259,17 @@ After that, implement in the src folder, tests folder, and other folders the cor
 
 After you've pushed everything to GitHub, run initial tests. 
 
-After that, double-check, fact-check all claims, and fix them; make sure everything has citations.
-
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
 
 Before you start training a model and running testing that's very long, write all code needed and push it to GitHub.
 
@@ -243,11 +283,35 @@ After you train each model, push everything to GitHub and Hugging Face with the 
 
 After you evaluate each model, push everything to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc.
 
+After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure that the evaluation of the hypotheses is correct. 
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
+
 After that, train and evaluate two or more main method models (if there are more) with a single seed wíth controls and baselines that don't need to be trained if they're available, then push it all to GitHub and Hugging Face with the paper, results, reports, an updated detailed README.md, website, etc. for each model.
 
-After that double-check, fact-check all claims and fix them, make sure everything has citation.
-
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure that the evaluation of the hypotheses is correct.
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
 
 After that, if needed, train and evaluate control model(s), then push it all to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc. 
 
@@ -261,9 +325,19 @@ After that, if needed, train and evaluate more baseline models, then push it all
 
 After that, if needed, train and evaluate ablation model(s) and push it all to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc. 
 
-After that double-check, fact-check all claims and fix them, make sure everything has citation.
-
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure that the evaluation of the hypotheses is correct. 
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
 
 After that, if needed, train and evaluate more ablation models and push it all to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc. 
 
@@ -275,11 +349,23 @@ After you train each model, push everything to GitHub and Hugging Face with the 
 
 After you evaluate each model, push everything to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc.
 
-After that triple-check, fact-check all claims and fix them, make sure there are no factual errors and hallucinations. Make sure everything possible has a citation with a link to the source. 
+After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
 
-After that, triple-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure that the evaluation of the hypotheses is correct. 
+
+After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+
+After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
+
+Ignore previous audits, do an independent audit.
+
+Make you sure to not remove any important information and visualizations in the audit.
 
 After that, if needed, train and evaluate more models and do the rest, then push it all to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc. 
+
+After that, double-check and fact-check all claims in all files and fix them and double-check if the results are scientifically sound and accurate.
 
 Write raw results into the results folder.
 
@@ -289,7 +375,7 @@ Make sure to periodically document results of all experiments with learnings in 
 
 Also write a learnings.md file in reports/experiments that includes all learnings, and learnings.md files for each experiment in their subfolders, where you explain what you learned from the literature review and SoTA methods review, from errors, mistakes, etc., what you tried and why, what issue you had and why, why something didn't work, how it was fixed, how you found this solution, why you picked this solution over others, what the result was and why, etc.
 
-Periodically report in chat and in reports/progress.md: What's the status and progress? What is done, what are you doing now, what is the current state of things, what is not done yet, what is planned? How much of the whole plan is done, and how much of it is left? How long will it take? How long will you wait when you're waiting? 
+Periodically report in chat and in reports/progress.md: What's the status and progress? What is done, what are you doing now, what is the current state of things, what is not done yet, what is planned? How much of the whole plan is done and how much of it is left? How long will it take? How long will you wait now? Highlight positive and negative results if there are any. List what experiments are being run and what models were trained before, and now, and what is planned, and how they differ. How do the current and planned runs differ from already completed runs?
 
 Write as much information from the plan as possible into reports/plan.md and keep updating it. 
 
@@ -297,13 +383,9 @@ You can write other .md files into other subfolders or reports/other subfolder.
 
 You have a week for training everything.
 
-You have 14 hours for the first training run (or runs if needed) with one seed, with the simplest useful evals and one or few controls and baselines. If the models don't learn properly, stop and keep trying to fix them until they do. If they need more time for training, give them more time. Its ok if you're over the initial limit and got no good results. The goal is to have at least one interesting good result, but having only negative results is also fine. 
+You have 12 hours for the first training run (or runs if needed) with one seed, with the simplest useful evals and one or few controls and baselines. If the models don't learn properly, stop and keep trying to fix them until they do. If they need more time for training, give them more time. Its ok if you're over the initial limit and got no good results. The goal is to have at least one interesting good result, but having only negative results is also fine. 
 
-Check progress every 5-minute interval when waiting for a run longer than 10 minutes. 
-
-Check progress every 15-minute interval when waiting for a run longer than 30 minutes.
-
-Check progress every 30-minute interval when waiting for a run longer than an hour. 
+When you're training something for longer, check the progress periodically to see if it still works and when it's finished to continue other things. 
 
 ## Logging and comments
 
@@ -325,9 +407,11 @@ Do a code review for correctness, security, maintainability, tests, reliability,
 
 Create a GitHub repo on my account in the terminal.
 
-Split commits into meaningful functional units.
+Split commits into meaningful functional units. Commit each functional unit as you go.
 
-Create new branches, pull requests, and merges for features on your own, instead of the user. Merge PRs on your own, always.
+Create new branches, pull requests, and merges for each feature. Merge each new feature as you go.
+
+Commit, create branches and merge PRs on your own, instead of the user, always.
 
 Make sure to NOT push credentials to GitHub.
 
@@ -398,3 +482,11 @@ Don't give yourself attribution in commits, issues, and PR messages; don't say g
 Use Codex app visual debugging abilities when needed.
 
 At the bottom of the paper, add an AI statement that you (Codex) wrote this codebase and paper, and that human cleanup and rewriting are in progress, while a human provided the exact specification that you executed. Don't mention it in README.md, only in the paper.
+
+## Antigravity
+
+Don't give yourself attribution in commits, issues, and PR messages; don't say generated by Antigravity.
+
+Use Antigravity app visual debugging abilities when needed.
+
+At the bottom of the paper, add an AI statement that you (Antigravity) wrote this codebase and paper, and that human cleanup and rewriting are in progress, while a human provided the exact specification that you executed. Don't mention it in README.md, only in the paper.
