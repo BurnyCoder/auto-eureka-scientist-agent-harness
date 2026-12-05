@@ -72,9 +72,9 @@ Make sure the math actually defines what it should, and if it reuses existing me
 
 Make sure that the evaluation of the hypotheses is correct.
 
-Double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations.
+Double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
-Make sure everything possible has a source in the web and in local results.
+Double-check that everything possible has a citation with a link to the source on the web and/or in local results. 
 
 Ignore previous audits, do an independent audit.
 
@@ -251,15 +251,13 @@ First do a literature review of papers, GitHub repos, HuggingFace, Kaggle, guide
 
 After that, write down a preregistration in the reports/preregistration.md with hypotheses, primary metric, analysis plan, falsification criteria, etc., and push it to GitHub before any results exist, with a detailed README.md. 
 
-After that, double-check, fact-check all claims and fix them, make sure everything has citation.
-
 After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review what you wrote, the math, experiments. Write reviews to the reports/reviews folder. 
 
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings.
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in literature review, state of the art review, preregistration, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -283,7 +281,7 @@ After that, make sure the math actually defines what it should, and if it reuses
 
 After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, code, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -319,7 +317,7 @@ After that, make sure there is no data leakage, that there are good baselines, c
 
 After that, make sure that the evaluation of the hypotheses is correct. 
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -345,7 +343,7 @@ After that, make sure there is no data leakage, that there are good baselines, c
 
 After that, make sure that the evaluation of the hypotheses is correct.
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -381,7 +379,7 @@ After that, fact-check that the methods aren't misused and that everything uses 
 
 After that, make sure that the evaluation of the hypotheses is correct. 
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -415,7 +413,7 @@ After that, make sure there is no data leakage, that there are good baselines, c
 
 After that, make sure that the evaluation of the hypotheses is correct. 
 
-After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 After that, double-check that everything possible has a citation with a link to the source on the web and/or in local results.
 
@@ -511,11 +509,11 @@ You can install anything you need to install to solve your problem. You can use 
 
 If you need to set up anything in a browser or an app, you can use computer use and browser use. And if computer use and browser use doesn't work, you can ask me. 
 
-## README.md, AGENTS.md, docs, results, paper, experiments, reports, experiment files, paper, HuggingFace card
+## README.md, AGENTS.md, docs, results, paper, experiments, reports, experiment files, paper, HuggingFace card, UI
 
 Make sure everything is updated and up to date according to the codebase and what you did. 
 
-Double-check, fact check all claims and fix them, make sure there are no factual errors and hallucinations. Make sure everything possible has a citation with a link to the source. 
+After that, double-check and fact-check all claims in README.md, docs, AGENTS.md, results, code, experiment reports, experiment files, paper, HuggingFace card, visuals, UI, etc., and fix them; make sure there are no factual errors or hallucinations. 
 
 Do not duplicate text. Deduplicate.
 
