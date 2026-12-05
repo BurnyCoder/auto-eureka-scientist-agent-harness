@@ -56,11 +56,19 @@ Check for potential confounders.
 
 Make it reproducible. 
 
+Red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write review to the reports/reviews folder. 
+
 Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
 
-Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible.
+Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, etc. 
+
+Make sure there is no reward hacking.
 
 Fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+Make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+Make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
 
 Make sure that the evaluation of the hypotheses is correct.
 
@@ -149,7 +157,7 @@ Compress the empirical results. Compress the research.
 
 ## Paper
 
-Write the paper a format of a good ML/AI paper posted to arXiv, when it comes to content and formatting, when it comes to semantics and syntax.
+Write the paper a format of a good ML/AI paper posted to arXiv and NeurIPS, when it comes to content and formatting, when it comes to semantics and syntax. You can have as many pages as you want. You can have as long an appendix as you want.
 
 Include an abstract, context, motivation, introduction, background, method, results, claims, implications, figures, related work, discussion, limitations, conclusion, appendices, etc. 
 
@@ -165,7 +173,7 @@ Do not add fluff filler words and sentences without technical meaning. Make sure
 
 Optimize for human readability and technical precision.
 
-Mention Libor “Burny” Burian as the author of the paper. 
+Mention Libor “Burny” Burian as the author of the paper. His affiliation is Hypercurious Lab. His email is burian.lib@gmail.com .
 
 Add today's date.
 
@@ -195,7 +203,7 @@ Always link to sources for methods, results, etc. that already exist in the lite
 
 Explain the whole paper in an image diagram for an X/Twitter post.
 
-Add a visual architecture diagram(s) like in AI/ML papers on arxiv. Add more diagrams if it's useful. 
+Add a visual architecture diagram(s) like in AI/ML papers on arXiv and NeurIPS. Add more diagrams if it's useful. 
 
 Then add image(s). Add video(s) if possible. Add labeled colorful interactive detailed visualizations of both positive and negative results, and expected ground truth, and so on, at the top of README.md, and in website and paper. 
 
@@ -245,6 +253,8 @@ After that, write down a preregistration in the reports/preregistration.md with 
 
 After that, double-check, fact-check all claims and fix them, make sure everything has citation.
 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review what you wrote, the math, experiments. Write reviews to the reports/reviews folder. 
+
 After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings.
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
@@ -259,9 +269,19 @@ After that, implement in the src folder, tests folder, and other folders the cor
 
 After you've pushed everything to GitHub, run initial tests. 
 
-After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the code, math, experiments. Write reviews to the reports/reviews folder. 
+
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure there is no reward hacking.
+
+After that, make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+After that, make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
+
+After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
 After that, double-check and fact-check all claims in all files and fix them; make sure there are no factual errors or hallucinations. 
 
@@ -283,9 +303,19 @@ After you train each model, push everything to GitHub and Hugging Face with the 
 
 After you evaluate each model, push everything to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc.
 
-After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure there is no reward hacking.
+
+After that, make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+After that, make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
+
+After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
 After that, make sure that the evaluation of the hypotheses is correct. 
 
@@ -299,9 +329,19 @@ Make you sure to not remove any important information and visualizations in the 
 
 After that, train and evaluate two or more main method models (if there are more) with a single seed wíth controls and baselines that don't need to be trained if they're available, then push it all to GitHub and Hugging Face with the paper, results, reports, an updated detailed README.md, website, etc. for each model.
 
-After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure there is no reward hacking.
+
+After that, make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+After that, make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
+
+After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
 After that, make sure that the evaluation of the hypotheses is correct.
 
@@ -325,7 +365,17 @@ After that, if needed, train and evaluate more baseline models, then push it all
 
 After that, if needed, train and evaluate ablation model(s) and push it all to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc. 
 
-After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
+
+After that, make sure there is no reward hacking.
+
+After that, make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+After that, make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
+
+After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
 
@@ -349,9 +399,19 @@ After you train each model, push everything to GitHub and Hugging Face with the 
 
 After you evaluate each model, push everything to GitHub and Hugging Face with the updated detailed paper, results, reports, detailed README.md, website, etc.
 
-After that, double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. Make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. Red team yourself. Adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder. 
+After that, red team yourself, adversarially review yourself. Like a NeurIPS reviewer. Review the paper, code, math, experiments. Write reviews to the reports/reviews folder.
+
+Double-check if the results are scientifically sound and accurate using scientific rigor. Make sure nothing, no substantial error in methodology, invalidates the scientific findings. 
 
 After that, fact-check that the methods aren't misused and that everything uses definitions, methods, etc. in ways that make sense according to how its used in the scientific fields. Make sure they respect the constraints of the scientific field.
+
+After that, make sure there is no reward hacking.
+
+After that, make sure the code actually implements what it should, and if it reuses existing methods, make sure it implements them as closely as possible to standard implementations in codebases on the internet.
+
+After that, make sure the math actually defines what it should, and if it reuses existing methods, make sure it defines them as closely as possible to standard definitions in papers on the internet. 
+
+After that, make sure there is no data leakage, that there are good baselines, controls, confounder analysis, error bars, proper generalization evals, ablations, controlling sensitivity to seed/hyperparams, having big enough samples, good statistical significance, confidence intervals, that there's no p-hacking, no graph crimes, that it's reproducible. 
 
 After that, make sure that the evaluation of the hypotheses is correct. 
 
@@ -437,7 +497,7 @@ Do as many steps as possible that you can do on your own yourself. If you ever r
 
 Do not look at the other project folders on this machine; stay only in the current one. 
 
-You can use D:\AI for extra space.
+Use D:\AI for extra space. Use either shared folders or project folders. Download models and datasets into shared folders.
 
 You can use WSL.
 
@@ -447,9 +507,9 @@ Use the GPU as much as possible.
 
 Run as much model inference and training as you can on the GPU instead of the CPU, when it's faster.
 
-You can install anything you need to install to solve your problem. You can use computer use for that.
+You can install anything you need to install to solve your problem. You can use computer use and browser use for that.
 
-If you need to set up anything in a browser or an app, you can use computer use. And if computer use doesn't work, you can ask me. 
+If you need to set up anything in a browser or an app, you can use computer use and browser use. And if computer use and browser use doesn't work, you can ask me. 
 
 ## README.md, AGENTS.md, docs, results, paper, experiments, reports, experiment files, paper, HuggingFace card
 
