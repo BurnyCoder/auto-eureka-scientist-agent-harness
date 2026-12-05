@@ -1,5 +1,7 @@
 # Auto Eureka Scientist
 
+How to force agents to do proper science? Make them reward hack less! Make them commit fewer scientific crimes! Make them fact-check themselves and classify if they committed scientific crimes!
+
 A resumable Python harness for research through **one selected coding CLI per run**: Claude Code or Codex. It sends the original policy, task, phase objective, and durable evidence into fresh contexts; checks artifacts; and advances through research, preregistration, implementation, pilot, comparisons, analysis, review, and publication.
 
 The motivation is inspectable execution: an agent's claim that it finished is insufficient. Protocol hashes, predictions, checkpoint hashes, source retrievals, publication receipts, and SQLite state make completion and failure visible. The workflow incorporates [Neel Nanda's research process](https://www.alignmentforum.org/s/5GT3yoYM9gRmMEKqL) and lessons from [Anthropic's long-running harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents). It does not guarantee correct science. See the [source and license review](docs/sources.md).
