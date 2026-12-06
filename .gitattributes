@@ -3,3 +3,4 @@ prompts/full.txt -text
 src/auto_eureka_scientist/resources/full.txt -text
 *.png binary
 *.pdf binary
+*.gif binary
