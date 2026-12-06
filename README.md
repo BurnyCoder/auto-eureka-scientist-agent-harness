@@ -118,8 +118,7 @@ flowchart TB
     Art[("Cycle files: protocols,<br/>predictions, checkpoints")]
     Pub["GitHub PRs · Pages ·<br/>Hugging Face collection"]
   end
-  Cycle -->|current phase| Loop
-  Loop -->|"accepted: next phase"| Cycle
+  Cycle <-->|"each phase runs the loop; acceptance advances the cycle"| Loop
   Loop --> Store
 ```
 
