@@ -13,11 +13,14 @@ import xml.etree.ElementTree as ET
 
 from auto_eureka_scientist.reporting import metrics, markdown_table, summarize_records, figures
 from auto_eureka_scientist.architecture import architecture_panel, render_architecture
+from auto_eureka_scientist.policy import policy_hash
 from auto_eureka_scientist.science import experiments
 from auto_eureka_scientist.util import read_json, write_json
+import readme_blocks
 
 
-def collect(root: Path):
+def collect(root: Path, refresh: bool = True):
+    """Load saved trial snapshots; refresh=True first rebuilds them from local workspaces when present."""
     trials = []
     destination = root/'reports/validation-data'
     destination.mkdir(parents=True,exist_ok=True)
@@ -33,7 +36,7 @@ def collect(root: Path):
         project = root/'workspaces'/f'eureka-digits-{backend}'
         summaries = sorted((project/'reports').glob('run-*.json'))
         saved = destination/f'{name}.json'
-        if summaries:
+        if refresh and summaries:
             run = read_json(summaries[-1])
             cycle = project/'cycles/001'
             summary = metrics(cycle) if (cycle/'research/registration.json').exists() else {'experiments':[],'primary':None}
@@ -52,23 +55,24 @@ def collect(root: Path):
     return trials
 
 
-def build(root: Path, pdf: bool):
-    trials = collect(root)
-    render_architecture(root/'reports/figures')
-    for extension in ('.png','.svg'):
-        shutil.copy2(root/'reports/figures'/f'architecture{extension}',root/'docs/images'/f'architecture{extension}')
+def repeated_snapshots(trials):
+    """The original Haiku cutoff stays in execution tables, but its unchanged records are shown once."""
     extended = next((trial for trial in trials if trial['name']=='haiku-extended'),None)
-    # Keep both execution checkpoints, but do not repeat identical scientific tables/figures.
-    repeated = {trial['name'] for trial in trials if trial['name']=='haiku-original'
-                and extended and trial['records']==extended['records']}
-    scientific_trials = [trial for trial in trials if trial['name'] not in repeated]
+    return {trial['name'] for trial in trials if trial['name']=='haiku-original'
+            and extended and trial['records']==extended['records']}
+
+
+def execution_table(trials):
     lines = ['| Trial | Status | Completed phases | Calls | Active minutes | Reported model identities |',
              '|---|---|---:|---:|---:|---|']
     for trial in trials:
         run = trial['run']
         identities = sorted({m for a in run['attempts'] for m in a['models']})
         lines.append(f"| {trial['name']} | {run['status']} | {len(run['completed_phases'])} | {run['calls']} | {run['active_seconds']/60:.2f} | {', '.join(identities) or 'not exposed'} |")
-    table = '\n'.join(lines)
+    return '\n'.join(lines)
+
+
+def method_table(scientific_trials):
     comparison = ['| Trial | Method | Test records | Mean accuracy | Seed SD |','|---|---|---:|---:|---:|']
     for trial in scientific_trials:
         methods = sorted({r['method'] for r in trial['summary']['experiments'] if r['split']=='test'})
@@ -76,12 +80,39 @@ def build(root: Path, pdf: bool):
             scores = [r['accuracy'] for r in trial['summary']['experiments'] if r['split']=='test' and r['method']==method]
             spread = f'{statistics.stdev(scores):.6f}' if len(scores)>1 else 'not estimable'
             comparison.append(f"| {trial['name']} | {method} | {len(scores)} | {statistics.mean(scores):.6f} | {spread} |")
-    comparison_table = '\n'.join(comparison)
+    return '\n'.join(comparison)
+
+
+def tests_sentence(root):
     test_path = root/'reports/offline-tests.xml'
-    tests = ''
-    if test_path.exists():
-        suite = ET.parse(test_path).getroot().find('testsuite')
-        tests = f"The saved offline test report records {suite.get('tests')} tests, {suite.get('failures')} failures and {suite.get('errors')} errors."
+    if not test_path.exists():
+        return ''
+    suite = ET.parse(test_path).getroot().find('testsuite')
+    return f"The saved offline test report records {suite.get('tests')} tests, {suite.get('failures')} failures and {suite.get('errors')} errors."
+
+
+def readme_sections(root, trials):
+    """Every generated README block, keyed by marker name; tests/test_readme.py compares README.md with this."""
+    repeated = repeated_snapshots(trials)
+    validation = readme_blocks.validation_block(execution_table(trials),tests_sentence(root),
+                                                method_table([t for t in trials if t['name'] not in repeated]))
+    return {'HIGHLIGHTS':readme_blocks.highlights(trials,policy_hash()),'CRIMES':readme_blocks.crimes_table(),
+            'PROTOCOL':readme_blocks.protocol_table(trials),'RESULTS':readme_blocks.results_table(trials),
+            'TODO':readme_blocks.todo_list(),'VALIDATION':validation}
+
+
+def build(root: Path, pdf: bool):
+    trials = collect(root)
+    render_architecture(root/'reports/figures')
+    for extension in ('.png','.svg'):
+        shutil.copy2(root/'reports/figures'/f'architecture{extension}',root/'docs/images'/f'architecture{extension}')
+    from readme_figures import render_readme_figures
+    render_readme_figures(trials,root/'docs/images')
+    # Keep both execution checkpoints, but do not repeat identical scientific tables/figures.
+    repeated = repeated_snapshots(trials)
+    scientific_trials = [trial for trial in trials if trial['name'] not in repeated]
+    table = execution_table(trials)
+    tests = tests_sentence(root)
     body = '# Recorded validation outcomes\n\n'+table+'\n\n'+tests+'\n'
     for trial in trials:
         run = trial['run']
@@ -171,16 +202,7 @@ Codex wrote this harness codebase and report from the exact specification suppli
 '''
     (root/'reports/validation-paper.md').write_text(paper,encoding='utf-8')
     readme = root/'README.md'
-    content = readme.read_text(encoding='utf-8')
-    start,end = '<!-- VALIDATION:START -->','<!-- VALIDATION:END -->'
-    block = (f'{start}\n## Recorded validation\n\n{table}\n\n[Full report](reports/validation-summary.md). {tests}\n\n'
-             'Saved test accuracies by method. SD describes the recorded seed variation, not a confidence interval.\n\n'
-             f'{comparison_table}\n\n![All recorded Luna scores, including the validation pilot](reports/figures/luna/figures/accuracy.png)\n{end}')
-    if start in content:
-        content = content[:content.index(start)]+block+content[content.index(end)+len(end):]
-    else:
-        content += '\n\n'+block+'\n'
-    readme.write_text(content,encoding='utf-8')
+    readme.write_text(readme_blocks.fill_markers(readme.read_text(encoding='utf-8'),readme_sections(root,trials)),encoding='utf-8')
     site = root/'site'
     site.mkdir(exist_ok=True)
     (site/'figures').mkdir(exist_ok=True)
