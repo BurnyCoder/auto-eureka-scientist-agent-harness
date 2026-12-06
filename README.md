@@ -98,30 +98,29 @@ No harness-level comparison against these systems was run.
 The same structure as a graph (rendered by GitHub's [Mermaid support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)):
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph Cycle["Research cycle: one phase at a time"]
-    direction TB
-    P1["1 Scope + research"] --> P2["2 Preregister<br/>protocol hash committed"]
-    P2 --> P3["3 Implement + publish core<br/>pushed before training"]
-    P3 --> P4["4 Pilot + publish"]
-    P4 --> P5["5 Comparative experiments"]
-    P5 --> P6["6 Analyze + distill"]
-    P6 --> P7["7 Review + repair"]
-    P7 --> P8["8 Publish + decide"]
+    direction LR
+    P1["1 Scope +<br/>research"] --> P2["2 Preregister<br/>hash committed"] --> P3["3 Implement +<br/>publish core"] --> P4["4 Pilot +<br/>publish"]
+    P4 --> P5["5 Comparative<br/>experiments"] --> P6["6 Analyze +<br/>distill"] --> P7["7 Review +<br/>repair"] --> P8["8 Publish +<br/>decide"]
     P8 -.->|optional new cycle| P1
   end
   subgraph Loop["Controller loop for every phase"]
-    direction TB
-    Ctx["Build context<br/>policy + task + phase objective + evidence"] --> CLI["One selected CLI<br/>Claude Code or Codex"]
-    CLI -->|"handoff JSON + artifacts"| Det{"Phase checks +<br/>rule-based detectors"}
-    Det -->|"violation: targeted repair"| Ctx
-    Det -->|accepted| Fin["Finalize + publish"]
+    direction LR
+    Ctx["Build context<br/>policy + task +<br/>objective + evidence"] --> CLI["One selected CLI<br/>Claude Code or Codex"]
+    CLI -->|"handoff JSON<br/>+ artifacts"| Det{"Phase checks +<br/>rule-based<br/>detectors"}
+    Det -->|"violation:<br/>targeted repair"| Ctx
+    Det -->|accepted| Fin["Finalize +<br/>publish"]
   end
-  Cycle -->|current phase| Ctx
-  Fin -->|next phase| Cycle
-  Fin --> DB[("SQLite: attempts, budgets, receipts")]
-  Fin --> Art[("Cycle files: protocols, predictions, checkpoints")]
-  Fin --> Pub["GitHub PRs · Pages explorer · Hugging Face collection"]
+  subgraph Store["Durable evidence"]
+    direction LR
+    DB[("SQLite: attempts,<br/>budgets, receipts")]
+    Art[("Cycle files: protocols,<br/>predictions, checkpoints")]
+    Pub["GitHub PRs · Pages ·<br/>Hugging Face collection"]
+  end
+  Cycle -->|current phase| Loop
+  Loop -->|"accepted: next phase"| Cycle
+  Loop --> Store
 ```
 
 ![NeurIPS-format poster of the project](docs/images/poster.png)
