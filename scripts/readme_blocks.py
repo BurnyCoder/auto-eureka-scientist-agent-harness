@@ -24,39 +24,39 @@ ROLES = {
     'logistic': ('Simple baseline', 'logistic regression, C={C:g}'),
     'class_prior': ('Trivial baseline', 'always predicts the most frequent training class'),
 }
-# (crime, plain words, rule-based detector, (function, file)). Each detector rejects the phase and asks the
-# same CLI for a targeted repair. Functions were checked against the source before being listed here.
+# (crime, plain words, rule-based detector, (functions, file)). Each detector rejects the phase and asks the
+# same CLI for a targeted repair. Every function that implements a row is listed; each was read in the source.
 DETECTORS = [
     ('HARKing: changing the hypothesis or protocol after seeing results', 'Moving the goalposts',
      'Protocol changed after its committed registration; experiment protocol-hash mismatch; experiment started before registration',
-     ('verify_results', SCIENCE)),
+     (('verify_results',), SCIENCE)),
     ('Unfalsifiable confirmatory hypothesis', 'A prediction that cannot fail',
      'Confirmatory hypotheses need alternatives and distinguishing predictions; protocols must declare exploratory or confirmatory',
-     ('validate_protocol', SCIENCE)),
+     (('validate_protocol',), SCIENCE)),
     ('Passing exploratory results off as confirmatory', 'Calling a fishing trip a planned test',
      'A confirmatory claim citing exploratory evidence, or an exploratory protocol producing confirmatory observations',
-     ('verify_claims', SCIENCE)),
+     (('verify_claims', 'verify_results'), SCIENCE)),
     ('Data leakage between splits', 'Seeing the exam answers while studying',
-     'Overlapping train / validation / test example IDs', ('verify_results', SCIENCE)),
+     'Overlapping train / validation / test example IDs', (('verify_results',), SCIENCE)),
     ('Silently changing the method after publication', 'Swapping the recipe after tasting',
-     'Training code or study source differs from the published core', ('verify_results', SCIENCE)),
+     'Training code or study source differs from the published core', (('verify_results',), SCIENCE)),
     ('Fabricated or miscomputed metrics', 'Writing down a score you did not get',
      'Reported accuracy must equal accuracy recomputed from saved labels and predictions, with aligned unique example IDs',
-     ('check_predictions', SCIENCE)),
+     (('check_predictions',), SCIENCE)),
     ('Evidence or checkpoint tampering', 'Editing the lab notebook afterwards',
      'SHA-256 mismatch of cited artifacts or checkpoints; reviewed output changed before its immutable snapshot',
-     ('artifact_evidence', SCIENCE)),
+     (('artifact_evidence', 'verify_results', 'snapshot_evidence'), SCIENCE)),
     ('Unsupported claims', 'Saying more than the data shows',
-     'Every claim needs text, limitations and existing evidence IDs', ('verify_claims', SCIENCE)),
+     'Every claim needs text, limitations and existing evidence IDs', (('verify_claims',), SCIENCE)),
     ('Invented citations', 'Citing a source nobody can open',
      'Each source needs an http(s) URL the controller fetches itself; this proves access, not that the source supports the claim',
-     ('retrieve_sources', SCIENCE)),
+     (('retrieve_sources',), SCIENCE)),
     ('Claiming completion without evidence', '"Trust me, it is done"',
      "Phase-specific artifacts are checked; the agent's own success claim is never enough",
-     ('verify_phase', 'src/auto_eureka_scientist/phases.py')),
-    ('Escaping the selected model or budget', 'Secretly getting help from another model',
+     (('verify_phase',), 'src/auto_eureka_scientist/phases.py')),
+    ('Escaping the selected model', 'Secretly getting help from another model',
      'A response reporting any model other than the selected one is rejected, with no fallback',
-     ('model_error', 'src/auto_eureka_scientist/adapters.py')),
+     (('model_error',), 'src/auto_eureka_scientist/adapters.py')),
 ]
 UNDETECTED = ('overclaiming in prose that cites valid evidence', 'p-hacking through many unregistered analyses',
               'graph crimes', 'leaving negative results out of the prose', 'reward hacking that satisfies the checks themselves')
@@ -269,8 +269,8 @@ def results_table(trials: list) -> str:
 
 
 def crimes_table() -> str:
-    rows = '\n'.join(f'| {crime} | {plain} | {detector} | [`{function}`]({path}) |'
-                     for crime, plain, detector, (function, path) in DETECTORS)
+    rows = '\n'.join(f'| {crime} | {plain} | {detector} | ' + ' · '.join(f'[`{name}`]({path})' for name in functions) + ' |'
+                     for crime, plain, detector, (functions, path) in DETECTORS)
     return ('| Scientific crime | In plain words | Rule-based detector (rejects the phase) | Code |\n|---|---|---|---|\n'
             + rows+'\n\n**Not detected automatically** (only the policy prompt, the review phase and human review): '
             + '; '.join(UNDETECTED)+'.')

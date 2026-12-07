@@ -321,9 +321,9 @@ def poster(trials, destination, policy_now):
     fits(y, bottom)
     # Column 2: rule-based detectors, then the registered validation protocol.
     y = top+160
-    for crime, plain, detector, (function, _) in rb.DETECTORS:
+    for crime, plain, detector, (functions, _) in rb.DETECTORS:
         y = flow(drawing, xs[1]+50, y, crime, 25, inner, INK, 'bold', gap=2)
-        y = flow(drawing, xs[1]+50, y, f'{detector} ({function})', 21, inner, MUTED, gap=14)
+        y = flow(drawing, xs[1]+50, y, f"{detector} ({', '.join(functions)})", 21, inner, MUTED, gap=10)
     y = flow(drawing, xs[1]+50, y+6, 'Not detected automatically: '+'; '.join(rb.UNDETECTED)+'.', 23, inner, OKABE['vermillion'], gap=40)
     drawing.text(xs[1]+50, y, 'Validation study (supplied fixture)', 32, TEAL, 'bold')
     y += 66
