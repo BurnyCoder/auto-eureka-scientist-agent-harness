@@ -322,114 +322,116 @@ z
     <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 660.642656)">(verify_results)</text>
    </g>
    <g id="text_39">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="702.380781" transform="rotate(-0 1087.2 702.380781)">Unfalsifiable confirmatory hypothesis</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="699.500781" transform="rotate(-0 1087.2 699.500781)">Unfalsifiable confirmatory hypothesis</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 733.174687)">Confirmatory hypotheses need alternatives and distinguishing</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 760.894687)">predictions; protocols must declare exploratory or confirmatory</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 788.322656)">(validate_protocol)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 730.294688)">Confirmatory hypotheses need alternatives and distinguishing</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 758.014688)">predictions; protocols must declare exploratory or confirmatory</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 785.442656)">(validate_protocol)</text>
    </g>
    <g id="text_41">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="830.060781" transform="rotate(-0 1087.2 830.060781)">Passing exploratory results off as confirmatory</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="824.300781" transform="rotate(-0 1087.2 824.300781)">Passing exploratory results off as confirmatory</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 860.854687)">A confirmatory claim citing exploratory evidence, or an exploratory</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 888.282656)">protocol producing confirmatory observations (verify_claims)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 855.094687)">A confirmatory claim citing exploratory evidence, or an exploratory</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 882.522656)">protocol producing confirmatory observations (verify_claims,</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 910.242656)">verify_results)</text>
    </g>
    <g id="text_43">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="930.020781" transform="rotate(-0 1087.2 930.020781)">Data leakage between splits</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="949.100781" transform="rotate(-0 1087.2 949.100781)">Data leakage between splits</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #506778" x="1087.2" y="960.522656" transform="rotate(-0 1087.2 960.522656)">Overlapping train / validation / test example IDs (verify_results)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #506778" x="1087.2" y="979.602656" transform="rotate(-0 1087.2 979.602656)">Overlapping train / validation / test example IDs (verify_results)</text>
    </g>
    <g id="text_45">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1002.260781" transform="rotate(-0 1087.2 1002.260781)">Silently changing the method after publication</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1018.460781" transform="rotate(-0 1087.2 1018.460781)">Silently changing the method after publication</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1033.054688)">Training code or study source differs from the published core</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1060.482656)">(verify_results)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1049.254687)">Training code or study source differs from the published core</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1076.682656)">(verify_results)</text>
    </g>
    <g id="text_47">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1102.318438" transform="rotate(-0 1087.2 1102.318438)">Fabricated or miscomputed metrics</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1115.638438" transform="rotate(-0 1087.2 1115.638438)">Fabricated or miscomputed metrics</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1133.014687)">Reported accuracy must equal accuracy recomputed from saved labels and</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1160.442656)">predictions, with aligned unique example IDs (check_predictions)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1146.334687)">Reported accuracy must equal accuracy recomputed from saved labels and</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1173.762656)">predictions, with aligned unique example IDs (check_predictions)</text>
    </g>
    <g id="text_49">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1202.180781" transform="rotate(-0 1087.2 1202.180781)">Evidence or checkpoint tampering</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1212.620781" transform="rotate(-0 1087.2 1212.620781)">Evidence or checkpoint tampering</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1232.974687)">SHA-256 mismatch of cited artifacts or checkpoints; reviewed output</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1260.402656)">changed before its immutable snapshot (artifact_evidence)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1243.414687)">SHA-256 mismatch of cited artifacts or checkpoints; reviewed output</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1270.842656)">changed before its immutable snapshot (artifact_evidence,</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1298.562656)">verify_results, snapshot_evidence)</text>
    </g>
    <g id="text_51">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1302.238437" transform="rotate(-0 1087.2 1302.238437)">Unsupported claims</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1337.518437" transform="rotate(-0 1087.2 1337.518437)">Unsupported claims</text>
    </g>
    <g id="text_52">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1332.934687)">Every claim needs text, limitations and existing evidence IDs</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1360.362656)">(verify_claims)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1368.214687)">Every claim needs text, limitations and existing evidence IDs</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1395.642656)">(verify_claims)</text>
    </g>
    <g id="text_53">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1404.620312" transform="rotate(-0 1087.2 1404.620312)">Invented citations</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1437.020312" transform="rotate(-0 1087.2 1437.020312)">Invented citations</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1432.894687)">Each source needs an http(s) URL the controller fetches itself; this</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1460.614687)">proves access, not that the source supports the claim</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1488.042656)">(retrieve_sources)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1465.294687)">Each source needs an http(s) URL the controller fetches itself; this</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1493.014687)">proves access, not that the source supports the claim</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1520.442656)">(retrieve_sources)</text>
    </g>
    <g id="text_55">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1529.780781" transform="rotate(-0 1087.2 1529.780781)">Claiming completion without evidence</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1559.300781" transform="rotate(-0 1087.2 1559.300781)">Claiming completion without evidence</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1560.574687)">Phase-specific artifacts are checked; the agent's own success claim is</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1588.002656)">never enough (verify_phase)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1590.094687)">Phase-specific artifacts are checked; the agent's own success claim is</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1617.522656)">never enough (verify_phase)</text>
    </g>
    <g id="text_57">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1629.740781" transform="rotate(-0 1087.2 1629.740781)">Escaping the selected model or budget</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="1656.380781" transform="rotate(-0 1087.2 1656.380781)">Escaping the selected model</text>
    </g>
    <g id="text_58">
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1660.534688)">A response reporting any model other than the selected one is</text>
-    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1687.962656)">rejected, with no fallback (model_error)</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1687.174688)">A response reporting any model other than the selected one is</text>
+    <text style="font-size: 21px; font-family: 'DejaVu Sans'; fill: #506778" transform="translate(1087.2 1714.602656)">rejected, with no fallback (model_error)</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1732.246563)">Not detected automatically: overclaiming in prose that cites</text>
-    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1762.606563)">valid evidence; p-hacking through many unregistered analyses;</text>
-    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1792.966563)">graph crimes; leaving negative results out of the prose; reward</text>
-    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1823.326563)">hacking that satisfies the checks themselves.</text>
+    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1756.006563)">Not detected automatically: overclaiming in prose that cites</text>
+    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1786.366563)">valid evidence; p-hacking through many unregistered analyses;</text>
+    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1816.726563)">graph crimes; leaving negative results out of the prose; reward</text>
+    <text style="font-size: 23px; font-family: 'DejaVu Sans'; fill: #d55e00" transform="translate(1087.2 1847.086563)">hacking that satisfies the checks themselves.</text>
    </g>
    <g id="text_60">
-    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f80" x="1087.2" y="1893.665" transform="rotate(-0 1087.2 1893.665)">Validation study (supplied fixture)</text>
+    <text style="font-weight: 700; font-size: 32px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f80" x="1087.2" y="1917.425" transform="rotate(-0 1087.2 1917.425)">Validation study (supplied fixture)</text>
    </g>
    <g id="text_61">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 1929.070625)">Data: UCI optical recognition of handwritten digits via scikit-</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 1957.804688)">learn load_digits: 1797 grayscale images of 8×8 pixels (64</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 1987.987656)">features), 10 classes</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 1952.830625)">Data: UCI optical recognition of handwritten digits via scikit-</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 1981.564687)">learn load_digits: 1797 grayscale images of 8×8 pixels (64</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2011.747656)">features), 10 classes</text>
    </g>
    <g id="text_62">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2023.390625)">Split: Stratified train / validation / test = 1078 / 359 / 360</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2052.430625)">examples, split seed 42</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2047.150625)">Split: Stratified train / validation / test = 1078 / 359 / 360</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2076.190625)">examples, split seed 42</text>
    </g>
    <g id="text_63">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="2090.801875" transform="rotate(-0 1087.2 2090.801875)">Model: MLP 64-128-10 with ReLU</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142d40" x="1087.2" y="2114.561875" transform="rotate(-0 1087.2 2114.561875)">Model: MLP 64-128-10 with ReLU</text>
    </g>
    <g id="text_64">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2124.910625)">Training: AdamW, learning rate 0.001, batch size 64, 50 epochs,</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2154.959531)">seeds 0, 1, 2</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2148.670625)">Training: AdamW, learning rate 0.001, batch size 64, 50 epochs,</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2178.719531)">seeds 0, 1, 2</text>
    </g>
    <g id="text_65">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2190.190625)">Arms: regularized weight decay 0.01; unregularized weight decay 0;</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2218.924687)">sensitivity weight decay 0.001; shuffled_labels weight decay 0.01;</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2247.964687)">logistic (C=1, max_iter 1000); class_prior</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2213.950625)">Arms: regularized weight decay 0.01; unregularized weight decay 0;</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2242.684688)">sensitivity weight decay 0.001; shuffled_labels weight decay 0.01;</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2271.724688)">logistic (C=1, max_iter 1000); class_prior</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2284.510625)">Primary metric: Mean over registered seeds of test</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2313.244688)">accuracy(weight_decay=0.01) minus test accuracy(weight_decay=0)</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2308.270625)">Primary metric: Mean over registered seeds of test</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2337.004687)">accuracy(weight_decay=0.01) minus test accuracy(weight_decay=0)</text>
    </g>
    <g id="text_67">
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2349.790625)">Analysis: Paired bootstrap over test examples, 10000 resamples, RNG</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2379.839531)">seed 2026; conditional on the trained models, seed variation</text>
-    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2407.870625)">reported separately</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2373.550625)">Analysis: Paired bootstrap over test examples, 10000 resamples, RNG</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2403.599531)">seed 2026; conditional on the trained models, seed variation</text>
+    <text style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #142d40" transform="translate(1087.2 2431.630625)">reported separately</text>
    </g>
    <g id="text_68">
     <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f80" x="2052" y="549.178125" transform="rotate(-0 2052 549.178125)">Accepted phases per recorded run</text>
